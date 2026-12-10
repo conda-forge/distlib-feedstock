@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: distlib
-  version: "0.4.4"
+  version: "0.4.5"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: ca4175b4ac7f71223cc30ed7248c45d2b38c2439d8ee6e498ab67ed63cf3508d
+  sha256: 0e40821787eb8831fad1a5a240bc1492f4b206dac47b2f6307576109a6539020
 
 build:
   number: 0
